@@ -1,0 +1,23 @@
+[project]
+name = "oms"
+version = "1.0.0"
+description = "Order-Marginalized Scoring for Any-Order Autoregressive Models (NeurIPS 2026)"
+requires-python = ">=3.10"
+# Versions used to produce every number in results/ (Python 3.13.11, CUDA 12.8; see README, "Exact reproduction").
+dependencies = [
+    "torch==2.11.0",
+    "numpy==2.3.3",
+    "scipy==1.16.2",
+    "pandas==2.3.2",
+    "matplotlib==3.10.6",
+    "transformers==4.53.0",     # GPT-2 tokenizer (MDLM-OWT)
+    "huggingface_hub==0.36.2",  # pinned-revision downloads (MDLM-OWT)
+    "safetensors==0.7.0",       # MDLM-OWT weights
+    "pyarrow==23.0.1",          # WikiText-103 parquet (MDLM-OWT)
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["oms*"]

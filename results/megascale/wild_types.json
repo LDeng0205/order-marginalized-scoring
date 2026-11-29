@@ -1,0 +1,2740 @@
+{
+ "config": {
+  "min_mutants": 10
+ },
+ "result": {
+  "wild_types": [
+   {
+    "name": "1A32.pdb",
+    "seed_index": 1,
+    "length": 63,
+    "n_mutants": 1195,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1AOY.pdb",
+    "seed_index": 2,
+    "length": 69,
+    "n_mutants": 1287,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1E0L.pdb",
+    "seed_index": 7,
+    "length": 37,
+    "n_mutants": 618,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1E6H.pdb",
+    "seed_index": 8,
+    "length": 61,
+    "n_mutants": 1087,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1ENH.pdb",
+    "seed_index": 11,
+    "length": 48,
+    "n_mutants": 902,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1F0M.pdb",
+    "seed_index": 12,
+    "length": 66,
+    "n_mutants": 1238,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1GJS.pdb",
+    "seed_index": 13,
+    "length": 45,
+    "n_mutants": 812,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1GL5.pdb",
+    "seed_index": 14,
+    "length": 58,
+    "n_mutants": 1072,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1GYZ.pdb",
+    "seed_index": 15,
+    "length": 59,
+    "n_mutants": 1121,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1H8K.pdb",
+    "seed_index": 16,
+    "length": 56,
+    "n_mutants": 1011,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1H92.pdb",
+    "seed_index": 17,
+    "length": 57,
+    "n_mutants": 983,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1I2T.pdb",
+    "seed_index": 18,
+    "length": 58,
+    "n_mutants": 1093,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1I6C.pdb",
+    "seed_index": 19,
+    "length": 39,
+    "n_mutants": 686,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1IFY.pdb",
+    "seed_index": 20,
+    "length": 44,
+    "n_mutants": 798,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1JIC.pdb",
+    "seed_index": 23,
+    "length": 55,
+    "n_mutants": 1008,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1K1V.pdb",
+    "seed_index": 24,
+    "length": 41,
+    "n_mutants": 760,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1LP1.pdb",
+    "seed_index": 25,
+    "length": 55,
+    "n_mutants": 1035,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1O6X.pdb",
+    "seed_index": 28,
+    "length": 72,
+    "n_mutants": 1356,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1OPS.pdb",
+    "seed_index": 29,
+    "length": 63,
+    "n_mutants": 1008,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1ORC.pdb",
+    "seed_index": 30,
+    "length": 63,
+    "n_mutants": 1195,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1PSE.pdb",
+    "seed_index": 33,
+    "length": 68,
+    "n_mutants": 1213,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1PV0.pdb",
+    "seed_index": 34,
+    "length": 44,
+    "n_mutants": 834,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1PWT.pdb",
+    "seed_index": 35,
+    "length": 57,
+    "n_mutants": 985,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1QKH.pdb",
+    "seed_index": 36,
+    "length": 68,
+    "n_mutants": 1267,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1QKX.pdb",
+    "seed_index": 37,
+    "length": 56,
+    "n_mutants": 956,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1QLY.pdb",
+    "seed_index": 38,
+    "length": 58,
+    "n_mutants": 1060,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1QP2.pdb",
+    "seed_index": 39,
+    "length": 63,
+    "n_mutants": 1078,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1R69.pdb",
+    "seed_index": 40,
+    "length": 61,
+    "n_mutants": 1122,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1SRM.pdb",
+    "seed_index": 44,
+    "length": 55,
+    "n_mutants": 1025,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1TG0.pdb",
+    "seed_index": 45,
+    "length": 64,
+    "n_mutants": 1074,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1TUC.pdb",
+    "seed_index": 46,
+    "length": 59,
+    "n_mutants": 1039,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1TUD.pdb",
+    "seed_index": 47,
+    "length": 60,
+    "n_mutants": 1045,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1UFM.pdb",
+    "seed_index": 50,
+    "length": 72,
+    "n_mutants": 1353,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1URF.pdb",
+    "seed_index": 51,
+    "length": 71,
+    "n_mutants": 1301,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1UZC.pdb",
+    "seed_index": 52,
+    "length": 63,
+    "n_mutants": 1162,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1V1C.pdb",
+    "seed_index": 53,
+    "length": 65,
+    "n_mutants": 1209,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1VII.pdb",
+    "seed_index": 54,
+    "length": 36,
+    "n_mutants": 633,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1W4F.pdb",
+    "seed_index": 55,
+    "length": 41,
+    "n_mutants": 655,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1W4G.pdb",
+    "seed_index": 56,
+    "length": 44,
+    "n_mutants": 666,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1W4H.pdb",
+    "seed_index": 57,
+    "length": 44,
+    "n_mutants": 797,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1WCL.pdb",
+    "seed_index": 58,
+    "length": 69,
+    "n_mutants": 1306,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1WR4.pdb",
+    "seed_index": 59,
+    "length": 36,
+    "n_mutants": 448,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1Y0M.pdb",
+    "seed_index": 60,
+    "length": 58,
+    "n_mutants": 1091,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1YP5.pdb",
+    "seed_index": 61,
+    "length": 57,
+    "n_mutants": 698,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1YRF.pdb",
+    "seed_index": 62,
+    "length": 35,
+    "n_mutants": 612,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1YU5.pdb",
+    "seed_index": 63,
+    "length": 65,
+    "n_mutants": 1201,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1ZHC.pdb",
+    "seed_index": 64,
+    "length": 68,
+    "n_mutants": 1054,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "1ZLM.pdb",
+    "seed_index": 65,
+    "length": 56,
+    "n_mutants": 1028,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2AMI.pdb",
+    "seed_index": 67,
+    "length": 72,
+    "n_mutants": 1332,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2B88.pdb",
+    "seed_index": 68,
+    "length": 54,
+    "n_mutants": 1000,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2B89.pdb",
+    "seed_index": 69,
+    "length": 54,
+    "n_mutants": 965,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2BTH.pdb",
+    "seed_index": 70,
+    "length": 44,
+    "n_mutants": 796,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2BTT.pdb",
+    "seed_index": 71,
+    "length": 61,
+    "n_mutants": 942,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2CDT.pdb",
+    "seed_index": 72,
+    "length": 56,
+    "n_mutants": 930,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2CJJ.pdb",
+    "seed_index": 73,
+    "length": 54,
+    "n_mutants": 763,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2D1U.pdb",
+    "seed_index": 74,
+    "length": 72,
+    "n_mutants": 1212,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2EXD.pdb",
+    "seed_index": 75,
+    "length": 58,
+    "n_mutants": 1060,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2GP8.pdb",
+    "seed_index": 76,
+    "length": 40,
+    "n_mutants": 723,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2HBB.pdb",
+    "seed_index": 77,
+    "length": 48,
+    "n_mutants": 781,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JN4.pdb",
+    "seed_index": 79,
+    "length": 66,
+    "n_mutants": 1067,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JT1.pdb",
+    "seed_index": 80,
+    "length": 67,
+    "n_mutants": 1264,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JTV.pdb",
+    "seed_index": 81,
+    "length": 63,
+    "n_mutants": 1056,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JVD.pdb",
+    "seed_index": 82,
+    "length": 39,
+    "n_mutants": 702,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JVG.pdb",
+    "seed_index": 83,
+    "length": 56,
+    "n_mutants": 1025,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JWS.pdb",
+    "seed_index": 84,
+    "length": 48,
+    "n_mutants": 902,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JWT.pdb",
+    "seed_index": 85,
+    "length": 50,
+    "n_mutants": 931,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2JZ2.pdb",
+    "seed_index": 86,
+    "length": 56,
+    "n_mutants": 1025,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K1B.pdb",
+    "seed_index": 87,
+    "length": 49,
+    "n_mutants": 929,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K28.pdb",
+    "seed_index": 88,
+    "length": 50,
+    "n_mutants": 915,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K2A.pdb",
+    "seed_index": 89,
+    "length": 63,
+    "n_mutants": 1141,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K5H.pdb",
+    "seed_index": 91,
+    "length": 62,
+    "n_mutants": 1118,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K5N.pdb",
+    "seed_index": 92,
+    "length": 67,
+    "n_mutants": 1236,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K5P.pdb",
+    "seed_index": 93,
+    "length": 64,
+    "n_mutants": 1209,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2K9D.pdb",
+    "seed_index": 94,
+    "length": 44,
+    "n_mutants": 823,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KCF.pdb",
+    "seed_index": 95,
+    "length": 36,
+    "n_mutants": 633,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KCM.pdb",
+    "seed_index": 96,
+    "length": 68,
+    "n_mutants": 1197,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KFV.pdb",
+    "seed_index": 97,
+    "length": 69,
+    "n_mutants": 1237,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KGT.pdb",
+    "seed_index": 98,
+    "length": 63,
+    "n_mutants": 1125,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KR3.pdb",
+    "seed_index": 99,
+    "length": 65,
+    "n_mutants": 1089,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KRU.pdb",
+    "seed_index": 101,
+    "length": 52,
+    "n_mutants": 890,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KVS.pdb",
+    "seed_index": 103,
+    "length": 67,
+    "n_mutants": 1202,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KVT.pdb",
+    "seed_index": 104,
+    "length": 52,
+    "n_mutants": 923,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KWH.pdb",
+    "seed_index": 105,
+    "length": 52,
+    "n_mutants": 975,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KXD.pdb",
+    "seed_index": 106,
+    "length": 71,
+    "n_mutants": 1168,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2KZJ.pdb",
+    "seed_index": 108,
+    "length": 50,
+    "n_mutants": 931,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L09.pdb",
+    "seed_index": 109,
+    "length": 52,
+    "n_mutants": 910,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L2D.pdb",
+    "seed_index": 110,
+    "length": 42,
+    "n_mutants": 635,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L2P.pdb",
+    "seed_index": 111,
+    "length": 55,
+    "n_mutants": 1024,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L33.pdb",
+    "seed_index": 112,
+    "length": 71,
+    "n_mutants": 1329,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L6Q.pdb",
+    "seed_index": 113,
+    "length": 55,
+    "n_mutants": 1040,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L7F.pdb",
+    "seed_index": 114,
+    "length": 51,
+    "n_mutants": 895,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L7M.pdb",
+    "seed_index": 115,
+    "length": 52,
+    "n_mutants": 933,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2L9R.pdb",
+    "seed_index": 116,
+    "length": 61,
+    "n_mutants": 1149,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LC2.pdb",
+    "seed_index": 117,
+    "length": 64,
+    "n_mutants": 1204,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LCL.pdb",
+    "seed_index": 118,
+    "length": 55,
+    "n_mutants": 968,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LGW.pdb",
+    "seed_index": 119,
+    "length": 65,
+    "n_mutants": 1214,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LHC.pdb",
+    "seed_index": 120,
+    "length": 46,
+    "n_mutants": 629,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LHR.pdb",
+    "seed_index": 121,
+    "length": 55,
+    "n_mutants": 938,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LJ3.pdb",
+    "seed_index": 122,
+    "length": 59,
+    "n_mutants": 1004,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LO1.pdb",
+    "seed_index": 123,
+    "length": 65,
+    "n_mutants": 1215,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LP5.pdb",
+    "seed_index": 124,
+    "length": 57,
+    "n_mutants": 1072,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LQK.pdb",
+    "seed_index": 125,
+    "length": 62,
+    "n_mutants": 985,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LUM.pdb",
+    "seed_index": 127,
+    "length": 56,
+    "n_mutants": 952,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LVN.pdb",
+    "seed_index": 128,
+    "length": 46,
+    "n_mutants": 720,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LYQ.pdb",
+    "seed_index": 132,
+    "length": 62,
+    "n_mutants": 1175,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2LYR.pdb",
+    "seed_index": 133,
+    "length": 62,
+    "n_mutants": 1177,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M0C.pdb",
+    "seed_index": 134,
+    "length": 48,
+    "n_mutants": 832,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M0Y.pdb",
+    "seed_index": 136,
+    "length": 66,
+    "n_mutants": 1208,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M2J.pdb",
+    "seed_index": 137,
+    "length": 71,
+    "n_mutants": 1346,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M2L.pdb",
+    "seed_index": 138,
+    "length": 52,
+    "n_mutants": 892,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M6Y.pdb",
+    "seed_index": 139,
+    "length": 59,
+    "n_mutants": 1068,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M8E.pdb",
+    "seed_index": 141,
+    "length": 38,
+    "n_mutants": 636,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M8I.pdb",
+    "seed_index": 142,
+    "length": 43,
+    "n_mutants": 755,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M8J.pdb",
+    "seed_index": 143,
+    "length": 43,
+    "n_mutants": 775,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M8U.pdb",
+    "seed_index": 144,
+    "length": 67,
+    "n_mutants": 1273,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M9E.pdb",
+    "seed_index": 145,
+    "length": 32,
+    "n_mutants": 475,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M9F.pdb",
+    "seed_index": 146,
+    "length": 33,
+    "n_mutants": 592,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2M9I.pdb",
+    "seed_index": 147,
+    "length": 34,
+    "n_mutants": 605,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MA4.pdb",
+    "seed_index": 148,
+    "length": 70,
+    "n_mutants": 1238,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MC5.pdb",
+    "seed_index": 149,
+    "length": 69,
+    "n_mutants": 1121,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MCH.pdb",
+    "seed_index": 150,
+    "length": 64,
+    "n_mutants": 1141,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MCK.pdb",
+    "seed_index": 151,
+    "length": 61,
+    "n_mutants": 946,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MH8.pdb",
+    "seed_index": 152,
+    "length": 54,
+    "n_mutants": 775,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MI6.pdb",
+    "seed_index": 153,
+    "length": 55,
+    "n_mutants": 1019,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MKY.pdb",
+    "seed_index": 154,
+    "length": 55,
+    "n_mutants": 1010,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MW9.pdb",
+    "seed_index": 157,
+    "length": 37,
+    "n_mutants": 665,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MWA.pdb",
+    "seed_index": 158,
+    "length": 37,
+    "n_mutants": 655,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MWB.pdb",
+    "seed_index": 159,
+    "length": 37,
+    "n_mutants": 672,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MXD.pdb",
+    "seed_index": 160,
+    "length": 53,
+    "n_mutants": 993,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2MYX.pdb",
+    "seed_index": 161,
+    "length": 52,
+    "n_mutants": 954,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2N4R.pdb",
+    "seed_index": 162,
+    "length": 37,
+    "n_mutants": 653,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2N88.pdb",
+    "seed_index": 163,
+    "length": 48,
+    "n_mutants": 887,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2O2W.pdb",
+    "seed_index": 165,
+    "length": 67,
+    "n_mutants": 1210,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2OCH.pdb",
+    "seed_index": 166,
+    "length": 62,
+    "n_mutants": 1072,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2OP7.pdb",
+    "seed_index": 167,
+    "length": 39,
+    "n_mutants": 684,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2QFF.pdb",
+    "seed_index": 170,
+    "length": 70,
+    "n_mutants": 1212,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2RJV.pdb",
+    "seed_index": 171,
+    "length": 64,
+    "n_mutants": 1186,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2RRT.pdb",
+    "seed_index": 173,
+    "length": 67,
+    "n_mutants": 1270,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2RRU.pdb",
+    "seed_index": 174,
+    "length": 40,
+    "n_mutants": 707,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2RU9.pdb",
+    "seed_index": 175,
+    "length": 68,
+    "n_mutants": 1124,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2WNM.pdb",
+    "seed_index": 176,
+    "length": 56,
+    "n_mutants": 1047,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2WQG.pdb",
+    "seed_index": 177,
+    "length": 41,
+    "n_mutants": 653,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2WXC.pdb",
+    "seed_index": 178,
+    "length": 44,
+    "n_mutants": 782,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2YSB.pdb",
+    "seed_index": 179,
+    "length": 43,
+    "n_mutants": 678,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "2YSF.pdb",
+    "seed_index": 180,
+    "length": 34,
+    "n_mutants": 534,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3CQT.pdb",
+    "seed_index": 182,
+    "length": 57,
+    "n_mutants": 1050,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3DKM.pdb",
+    "seed_index": 183,
+    "length": 72,
+    "n_mutants": 1234,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3I35.pdb",
+    "seed_index": 184,
+    "length": 57,
+    "n_mutants": 1045,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3L1X.pdb",
+    "seed_index": 185,
+    "length": 69,
+    "n_mutants": 1107,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3MYC.pdb",
+    "seed_index": 186,
+    "length": 63,
+    "n_mutants": 1163,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3V1A.pdb",
+    "seed_index": 189,
+    "length": 44,
+    "n_mutants": 829,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "3ZGK.pdb",
+    "seed_index": 190,
+    "length": 69,
+    "n_mutants": 1301,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "4C26.pdb",
+    "seed_index": 192,
+    "length": 62,
+    "n_mutants": 1155,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "4G3O.pdb",
+    "seed_index": 193,
+    "length": 47,
+    "n_mutants": 803,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "4HCK.pdb",
+    "seed_index": 194,
+    "length": 59,
+    "n_mutants": 1034,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "4UZW.pdb",
+    "seed_index": 196,
+    "length": 44,
+    "n_mutants": 769,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5AHT.pdb",
+    "seed_index": 197,
+    "length": 43,
+    "n_mutants": 555,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5JRT.pdb",
+    "seed_index": 202,
+    "length": 59,
+    "n_mutants": 1118,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5KPH.pdb",
+    "seed_index": 203,
+    "length": 69,
+    "n_mutants": 1287,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5LXJ.pdb",
+    "seed_index": 205,
+    "length": 47,
+    "n_mutants": 851,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5OAO.pdb",
+    "seed_index": 206,
+    "length": 57,
+    "n_mutants": 985,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5UBS.pdb",
+    "seed_index": 208,
+    "length": 56,
+    "n_mutants": 1025,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5UCE.pdb",
+    "seed_index": 209,
+    "length": 56,
+    "n_mutants": 987,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5UP5.pdb",
+    "seed_index": 210,
+    "length": 39,
+    "n_mutants": 649,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5UYO.pdb",
+    "seed_index": 211,
+    "length": 41,
+    "n_mutants": 751,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5VNT.pdb",
+    "seed_index": 212,
+    "length": 62,
+    "n_mutants": 1146,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "5Z2S.pdb",
+    "seed_index": 214,
+    "length": 47,
+    "n_mutants": 645,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6ACV.pdb",
+    "seed_index": 216,
+    "length": 66,
+    "n_mutants": 1152,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6EWS.pdb",
+    "seed_index": 218,
+    "length": 56,
+    "n_mutants": 1031,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6EWT.pdb",
+    "seed_index": 219,
+    "length": 57,
+    "n_mutants": 1020,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6EWU.pdb",
+    "seed_index": 220,
+    "length": 56,
+    "n_mutants": 1005,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6FVC.pdb",
+    "seed_index": 221,
+    "length": 44,
+    "n_mutants": 777,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6IWS.pdb",
+    "seed_index": 223,
+    "length": 65,
+    "n_mutants": 1151,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6M3N.pdb",
+    "seed_index": 224,
+    "length": 64,
+    "n_mutants": 1215,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6NMW.pdb",
+    "seed_index": 227,
+    "length": 59,
+    "n_mutants": 1014,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6OBK.pdb",
+    "seed_index": 228,
+    "length": 40,
+    "n_mutants": 698,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6SCW.pdb",
+    "seed_index": 230,
+    "length": 61,
+    "n_mutants": 1047,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6SOW.pdb",
+    "seed_index": 231,
+    "length": 50,
+    "n_mutants": 935,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "6YSE.pdb",
+    "seed_index": 233,
+    "length": 37,
+    "n_mutants": 564,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "7BPM.pdb",
+    "seed_index": 234,
+    "length": 69,
+    "n_mutants": 1300,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "7JJK.pdb",
+    "seed_index": 235,
+    "length": 57,
+    "n_mutants": 1010,
+    "kind": "natural",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EA|run2_0290_0001.pdb",
+    "seed_index": 240,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run2_0325_0005.pdb",
+    "seed_index": 241,
+    "length": 47,
+    "n_mutants": 888,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run3_0321_0005.pdb",
+    "seed_index": 242,
+    "length": 47,
+    "n_mutants": 891,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run3_0525_0006.pdb",
+    "seed_index": 243,
+    "length": 47,
+    "n_mutants": 869,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run3_1140_0005.pdb",
+    "seed_index": 244,
+    "length": 47,
+    "n_mutants": 892,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run5_0050_0004.pdb",
+    "seed_index": 245,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run6_0680_0006.pdb",
+    "seed_index": 246,
+    "length": 47,
+    "n_mutants": 882,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run6_1429_0006.pdb",
+    "seed_index": 247,
+    "length": 47,
+    "n_mutants": 887,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run7_1025_0001.pdb",
+    "seed_index": 248,
+    "length": 47,
+    "n_mutants": 883,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EA|run7_1572_0002.pdb",
+    "seed_index": 249,
+    "length": 47,
+    "n_mutants": 871,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "EEHEE_rd3_0019.pdb",
+    "seed_index": 250,
+    "length": 43,
+    "n_mutants": 739,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0094.pdb",
+    "seed_index": 251,
+    "length": 43,
+    "n_mutants": 790,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0130.pdb",
+    "seed_index": 252,
+    "length": 43,
+    "n_mutants": 765,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0146.pdb",
+    "seed_index": 253,
+    "length": 43,
+    "n_mutants": 785,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0602.pdb",
+    "seed_index": 254,
+    "length": 43,
+    "n_mutants": 814,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0657.pdb",
+    "seed_index": 255,
+    "length": 43,
+    "n_mutants": 748,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_0809.pdb",
+    "seed_index": 256,
+    "length": 43,
+    "n_mutants": 689,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1049.pdb",
+    "seed_index": 257,
+    "length": 43,
+    "n_mutants": 810,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1367.pdb",
+    "seed_index": 258,
+    "length": 43,
+    "n_mutants": 773,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1498.pdb",
+    "seed_index": 259,
+    "length": 43,
+    "n_mutants": 801,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1587.pdb",
+    "seed_index": 260,
+    "length": 43,
+    "n_mutants": 760,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1615.pdb",
+    "seed_index": 261,
+    "length": 43,
+    "n_mutants": 760,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1702.pdb",
+    "seed_index": 262,
+    "length": 43,
+    "n_mutants": 813,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1716.pdb",
+    "seed_index": 263,
+    "length": 43,
+    "n_mutants": 756,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1810.pdb",
+    "seed_index": 264,
+    "length": 43,
+    "n_mutants": 738,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd3_1818.pdb",
+    "seed_index": 265,
+    "length": 43,
+    "n_mutants": 789,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0003.pdb",
+    "seed_index": 266,
+    "length": 43,
+    "n_mutants": 813,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0005.pdb",
+    "seed_index": 267,
+    "length": 43,
+    "n_mutants": 782,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0256.pdb",
+    "seed_index": 268,
+    "length": 43,
+    "n_mutants": 810,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0308.pdb",
+    "seed_index": 269,
+    "length": 43,
+    "n_mutants": 598,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0363.pdb",
+    "seed_index": 270,
+    "length": 43,
+    "n_mutants": 799,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0371.pdb",
+    "seed_index": 271,
+    "length": 43,
+    "n_mutants": 813,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0469.pdb",
+    "seed_index": 272,
+    "length": 43,
+    "n_mutants": 790,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0470.pdb",
+    "seed_index": 273,
+    "length": 43,
+    "n_mutants": 792,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0481.pdb",
+    "seed_index": 274,
+    "length": 43,
+    "n_mutants": 805,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0647.pdb",
+    "seed_index": 275,
+    "length": 43,
+    "n_mutants": 808,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0763.pdb",
+    "seed_index": 276,
+    "length": 43,
+    "n_mutants": 807,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0784.pdb",
+    "seed_index": 277,
+    "length": 43,
+    "n_mutants": 734,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EEHEE_rd4_0794.pdb",
+    "seed_index": 278,
+    "length": 43,
+    "n_mutants": 806,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd1_0101.pdb",
+    "seed_index": 279,
+    "length": 40,
+    "n_mutants": 732,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd1_0407.pdb",
+    "seed_index": 280,
+    "length": 40,
+    "n_mutants": 726,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd1_0459.pdb",
+    "seed_index": 281,
+    "length": 40,
+    "n_mutants": 654,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0152.pdb",
+    "seed_index": 282,
+    "length": 40,
+    "n_mutants": 696,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0191.pdb",
+    "seed_index": 283,
+    "length": 40,
+    "n_mutants": 643,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0196.pdb",
+    "seed_index": 284,
+    "length": 40,
+    "n_mutants": 735,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0372.pdb",
+    "seed_index": 285,
+    "length": 40,
+    "n_mutants": 730,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0487.pdb",
+    "seed_index": 286,
+    "length": 40,
+    "n_mutants": 728,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0601.pdb",
+    "seed_index": 287,
+    "length": 40,
+    "n_mutants": 657,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_0751.pdb",
+    "seed_index": 288,
+    "length": 40,
+    "n_mutants": 629,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_1106.pdb",
+    "seed_index": 289,
+    "length": 40,
+    "n_mutants": 646,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd2_1257.pdb",
+    "seed_index": 290,
+    "length": 40,
+    "n_mutants": 664,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd3_0035.pdb",
+    "seed_index": 291,
+    "length": 40,
+    "n_mutants": 705,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd3_0053.pdb",
+    "seed_index": 292,
+    "length": 40,
+    "n_mutants": 711,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0044.pdb",
+    "seed_index": 293,
+    "length": 40,
+    "n_mutants": 640,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0086.pdb",
+    "seed_index": 294,
+    "length": 40,
+    "n_mutants": 665,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0098.pdb",
+    "seed_index": 295,
+    "length": 40,
+    "n_mutants": 714,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0172.pdb",
+    "seed_index": 296,
+    "length": 40,
+    "n_mutants": 676,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0195.pdb",
+    "seed_index": 297,
+    "length": 40,
+    "n_mutants": 745,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0325.pdb",
+    "seed_index": 298,
+    "length": 40,
+    "n_mutants": 722,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0394.pdb",
+    "seed_index": 299,
+    "length": 40,
+    "n_mutants": 661,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0463.pdb",
+    "seed_index": 300,
+    "length": 40,
+    "n_mutants": 732,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0502.pdb",
+    "seed_index": 301,
+    "length": 40,
+    "n_mutants": 702,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0625.pdb",
+    "seed_index": 302,
+    "length": 40,
+    "n_mutants": 663,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0726.pdb",
+    "seed_index": 303,
+    "length": 40,
+    "n_mutants": 694,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0840.pdb",
+    "seed_index": 304,
+    "length": 40,
+    "n_mutants": 690,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0864.pdb",
+    "seed_index": 305,
+    "length": 40,
+    "n_mutants": 570,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "EHEE_rd4_0877.pdb",
+    "seed_index": 306,
+    "length": 40,
+    "n_mutants": 689,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "GG|run1_1390_0006.pdb",
+    "seed_index": 307,
+    "length": 47,
+    "n_mutants": 887,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run2_0085_0001.pdb",
+    "seed_index": 308,
+    "length": 47,
+    "n_mutants": 885,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run3_1315_0003.pdb",
+    "seed_index": 309,
+    "length": 47,
+    "n_mutants": 881,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run3_1365_0003.pdb",
+    "seed_index": 310,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run4_0284_0002.pdb",
+    "seed_index": 311,
+    "length": 47,
+    "n_mutants": 886,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run4_0467_0002.pdb",
+    "seed_index": 312,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run4_1050_0002.pdb",
+    "seed_index": 313,
+    "length": 47,
+    "n_mutants": 885,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run5_0637_0006.pdb",
+    "seed_index": 314,
+    "length": 47,
+    "n_mutants": 885,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run5_1147_0004.pdb",
+    "seed_index": 315,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run5_1309_0004.pdb",
+    "seed_index": 316,
+    "length": 47,
+    "n_mutants": 879,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run6_0775_0006.pdb",
+    "seed_index": 317,
+    "length": 47,
+    "n_mutants": 887,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run6_0851_0003.pdb",
+    "seed_index": 318,
+    "length": 47,
+    "n_mutants": 891,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "GG|run6_1310_0004.pdb",
+    "seed_index": 319,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "HEEH_KT_rd6_0007.pdb",
+    "seed_index": 320,
+    "length": 43,
+    "n_mutants": 796,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_0280.pdb",
+    "seed_index": 321,
+    "length": 43,
+    "n_mutants": 798,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_0746.pdb",
+    "seed_index": 322,
+    "length": 43,
+    "n_mutants": 802,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_0790.pdb",
+    "seed_index": 323,
+    "length": 43,
+    "n_mutants": 794,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_0793.pdb",
+    "seed_index": 324,
+    "length": 43,
+    "n_mutants": 791,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_0872.pdb",
+    "seed_index": 325,
+    "length": 43,
+    "n_mutants": 786,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_1415.pdb",
+    "seed_index": 326,
+    "length": 43,
+    "n_mutants": 814,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_3546.pdb",
+    "seed_index": 327,
+    "length": 43,
+    "n_mutants": 798,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_KT_rd6_3632.pdb",
+    "seed_index": 328,
+    "length": 43,
+    "n_mutants": 793,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_rd3_0055.pdb",
+    "seed_index": 329,
+    "length": 43,
+    "n_mutants": 794,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_rd3_0223.pdb",
+    "seed_index": 330,
+    "length": 43,
+    "n_mutants": 765,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_rd4_0094.pdb",
+    "seed_index": 331,
+    "length": 43,
+    "n_mutants": 801,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_rd4_0097.pdb",
+    "seed_index": 332,
+    "length": 43,
+    "n_mutants": 812,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HEEH_rd4_0349.pdb",
+    "seed_index": 333,
+    "length": 43,
+    "n_mutants": 806,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0142.pdb",
+    "seed_index": 334,
+    "length": 43,
+    "n_mutants": 799,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0244.pdb",
+    "seed_index": 335,
+    "length": 43,
+    "n_mutants": 766,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0335.pdb",
+    "seed_index": 336,
+    "length": 43,
+    "n_mutants": 810,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0473.pdb",
+    "seed_index": 337,
+    "length": 43,
+    "n_mutants": 802,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0493.pdb",
+    "seed_index": 338,
+    "length": 43,
+    "n_mutants": 808,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0516.pdb",
+    "seed_index": 339,
+    "length": 43,
+    "n_mutants": 792,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0578.pdb",
+    "seed_index": 340,
+    "length": 43,
+    "n_mutants": 789,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0598.pdb",
+    "seed_index": 341,
+    "length": 43,
+    "n_mutants": 782,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0606.pdb",
+    "seed_index": 342,
+    "length": 43,
+    "n_mutants": 797,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd1_0949.pdb",
+    "seed_index": 343,
+    "length": 43,
+    "n_mutants": 785,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd2_0155.pdb",
+    "seed_index": 344,
+    "length": 43,
+    "n_mutants": 790,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd2_0181.pdb",
+    "seed_index": 345,
+    "length": 43,
+    "n_mutants": 810,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0124.pdb",
+    "seed_index": 346,
+    "length": 43,
+    "n_mutants": 803,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0395.pdb",
+    "seed_index": 347,
+    "length": 43,
+    "n_mutants": 774,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0557.pdb",
+    "seed_index": 348,
+    "length": 43,
+    "n_mutants": 796,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0613.pdb",
+    "seed_index": 349,
+    "length": 43,
+    "n_mutants": 770,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0676.pdb",
+    "seed_index": 350,
+    "length": 43,
+    "n_mutants": 804,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0816.pdb",
+    "seed_index": 351,
+    "length": 43,
+    "n_mutants": 732,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "HHH_rd4_0870.pdb",
+    "seed_index": 352,
+    "length": 43,
+    "n_mutants": 805,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "XX|run10_1081_0004.pdb",
+    "seed_index": 353,
+    "length": 47,
+    "n_mutants": 890,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run1_0254_0003.pdb",
+    "seed_index": 354,
+    "length": 47,
+    "n_mutants": 880,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run1_0367_0004.pdb",
+    "seed_index": 355,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run1_0455_0002.pdb",
+    "seed_index": 356,
+    "length": 47,
+    "n_mutants": 883,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run1_0461_0006.pdb",
+    "seed_index": 357,
+    "length": 47,
+    "n_mutants": 890,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run3_1384_0005.pdb",
+    "seed_index": 358,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run5_0690_0002.pdb",
+    "seed_index": 359,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run5_1034_0004.pdb",
+    "seed_index": 360,
+    "length": 47,
+    "n_mutants": 878,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run6_1020_0004.pdb",
+    "seed_index": 361,
+    "length": 47,
+    "n_mutants": 889,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run6_1081_0004.pdb",
+    "seed_index": 362,
+    "length": 47,
+    "n_mutants": 882,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run7_0974_0003.pdb",
+    "seed_index": 363,
+    "length": 47,
+    "n_mutants": 858,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run8_0733_0006.pdb",
+    "seed_index": 364,
+    "length": 47,
+    "n_mutants": 887,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run8_1063_0003.pdb",
+    "seed_index": 365,
+    "length": 47,
+    "n_mutants": 878,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "XX|run8_1098_0003.pdb",
+    "seed_index": 366,
+    "length": 47,
+    "n_mutants": 885,
+    "kind": "designed",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "r10_437_TrROS_Hall.pdb",
+    "seed_index": 368,
+    "length": 47,
+    "n_mutants": 876,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r10_490_TrROS_Hall.pdb",
+    "seed_index": 369,
+    "length": 47,
+    "n_mutants": 883,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r10_572_TrROS_Hall.pdb",
+    "seed_index": 370,
+    "length": 47,
+    "n_mutants": 883,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_1081_TrROS_Hall.pdb",
+    "seed_index": 371,
+    "length": 49,
+    "n_mutants": 893,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_233_TrROS_Hall.pdb",
+    "seed_index": 372,
+    "length": 49,
+    "n_mutants": 926,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_569_TrROS_Hall.pdb",
+    "seed_index": 373,
+    "length": 49,
+    "n_mutants": 914,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_797_TrROS_Hall.pdb",
+    "seed_index": 374,
+    "length": 49,
+    "n_mutants": 926,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_829_TrROS_Hall.pdb",
+    "seed_index": 375,
+    "length": 49,
+    "n_mutants": 923,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r11_951_TrROS_Hall.pdb",
+    "seed_index": 376,
+    "length": 49,
+    "n_mutants": 921,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r12_757_TrROS_Hall.pdb",
+    "seed_index": 377,
+    "length": 54,
+    "n_mutants": 977,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r15_550_TrROS_Hall.pdb",
+    "seed_index": 379,
+    "length": 60,
+    "n_mutants": 1123,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r16_88_TrROS_Hall.pdb",
+    "seed_index": 380,
+    "length": 63,
+    "n_mutants": 1185,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r18_3_TrROS_Hall.pdb",
+    "seed_index": 381,
+    "length": 52,
+    "n_mutants": 985,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r3_162_TrROS_Hall.pdb",
+    "seed_index": 382,
+    "length": 51,
+    "n_mutants": 957,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r4_412_TrROS_Hall.pdb",
+    "seed_index": 383,
+    "length": 46,
+    "n_mutants": 865,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r4_43_TrROS_Hall.pdb",
+    "seed_index": 384,
+    "length": 46,
+    "n_mutants": 861,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r6_560_TrROS_Hall.pdb",
+    "seed_index": 385,
+    "length": 56,
+    "n_mutants": 1050,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r6_831_TrROS_Hall.pdb",
+    "seed_index": 386,
+    "length": 56,
+    "n_mutants": 1054,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "r7_587_TrROS_Hall.pdb",
+    "seed_index": 387,
+    "length": 48,
+    "n_mutants": 892,
+    "kind": "designed",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2K43S_2KVV.pdb",
+    "seed_index": 388,
+    "length": 61,
+    "n_mutants": 1002,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2R14S|R16S_2L3X.pdb",
+    "seed_index": 389,
+    "length": 66,
+    "n_mutants": 1236,
+    "kind": "variant",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "v2R31S|R32S_2N5D.pdb",
+    "seed_index": 390,
+    "length": 70,
+    "n_mutants": 1304,
+    "kind": "variant",
+    "in_stabddg_splits": false
+   },
+   {
+    "name": "v2_2HDZ.pdb",
+    "seed_index": 392,
+    "length": 50,
+    "n_mutants": 886,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_2LC2.pdb",
+    "seed_index": 394,
+    "length": 56,
+    "n_mutants": 1060,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_2LDM.pdb",
+    "seed_index": 395,
+    "length": 51,
+    "n_mutants": 965,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_2LXE.pdb",
+    "seed_index": 396,
+    "length": 53,
+    "n_mutants": 997,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_2M5A.pdb",
+    "seed_index": 397,
+    "length": 56,
+    "n_mutants": 1044,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_4UZX.pdb",
+    "seed_index": 398,
+    "length": 58,
+    "n_mutants": 1094,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   },
+   {
+    "name": "v2_6IVS.pdb",
+    "seed_index": 400,
+    "length": 48,
+    "n_mutants": 904,
+    "kind": "variant",
+    "in_stabddg_splits": true
+   }
+  ],
+  "counts": {
+   "wt_names_in_csv": 479,
+   "with_alphafold_model": 401,
+   "selected": 337,
+   "mutants": 306501,
+   "natural": 181,
+   "designed": 146,
+   "variant": 10,
+   "stabddg_splits": 298,
+   "stabddg_splits_selected": 298,
+   "distinct_lengths": 41
+  },
+  "inputs": {
+   "csv_sha256": "0c7b2bf1f162122d83d5bb39b901cc446e436b5643684ca268f934be145d8398",
+   "pdb_digest": "5813d7a799932c510dced4dcf8bd27abea834ab2cddbef9f2716b5a8e0da3a09"
+  }
+ },
+ "timing": null,
+ "meta": {
+  "git_commit": "6500fc99c6d40232771cd61ebbf0cf8963f223db",
+  "git_dirty": false,
+  "argv": [
+   "experiments/megascale.py",
+   "prepare",
+   "--csv",
+   "data/megascale/Tsuboyama2023_Dataset2_Dataset3_20230416.csv",
+   "--pdb_dir",
+   "data/megascale/AlphaFold_model_PDBs"
+  ],
+  "python": "3.13.11",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "deterministic": true,
+  "time": "2026-11-04 16:08:02"
+ }
+}
